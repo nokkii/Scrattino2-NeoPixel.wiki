@@ -19,3 +19,7 @@ ScratchにLED操作のコマンドだけ追加する場合は
 https://github.com/nokkii/Scrattino2-NeoPixel/blob/dev/neopixel_support/scrattino2_resources/extension/scrattino2.s2e
 外部ソフトとの通信は隠し機能になっているので、Scratchから、
 「Shift」キーを押しながら「ファイル」を選択して「実験的なHTTP拡張を読み込む」から読み込んでください
+
+
+このページの短縮URL
+https://bit.ly/2opthGU
